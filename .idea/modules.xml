@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/inteliJ setup.iml" filepath="$PROJECT_DIR$/inteliJ setup.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/java-setup-danny-t.iml" filepath="$PROJECT_DIR$/.idea/java-setup-danny-t.iml" />
+>>>>>>> 1bdf668bec13a8e7d281f6c411c46f4fe2f21002
     </modules>
   </component>
 </project>
